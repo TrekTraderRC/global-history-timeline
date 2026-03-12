@@ -1,0 +1,7 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+au_indigenous,oceania,au,澳大利亚,Australia,原住民澳大利亚,Indigenous Australia,-1000,1788,,2789,main,,欧洲殖民前澳大利亚原住民社会与文化阶段,Indigenous societies and cultures in Australia before European colonization,多中心,Multiple Centers,#22c55e,1,FALSE
+au_british_colony,oceania,au,澳大利亚,Australia,英属殖民澳大利亚,Colonial Australia,1788,1901,,114,main,,从新南威尔士殖民地建立到联邦成立前的阶段,The period from the founding of New South Wales to federation,悉尼 / 墨尔本 / 各殖民地首府,Sydney / Melbourne / Colonial Capitals,#38bdf8,2,FALSE
+au_gold_rush,oceania,au,澳大利亚,Australia,淘金热时期,Australian Gold Rush Era,1851,1890,,40,parallel,,推动人口增长与殖民地经济转型的重要阶段,A major phase of demographic growth and colonial transformation,墨尔本 / 巴拉瑞特,Melbourne / Ballarat,#f59e0b,3,FALSE
+au_federation,oceania,au,澳大利亚,Australia,澳大利亚联邦成立,Federation of Australia,1901,1942,,42,main,,现代澳大利亚联邦国家形成阶段,The formative phase of the modern Australian federation,墨尔本 / 堪培拉,Melbourne / Canberra,#dc2626,4,FALSE
+au_postwar,oceania,au,澳大利亚,Australia,战后澳大利亚,Postwar Australia,1942,1986,,45,main,,战后国家建设、移民扩张与国际定位重塑阶段,"Postwar nation-building, immigration expansion, and strategic realignment",堪培拉,Canberra,#2563eb,5,FALSE
+au_modern,oceania,au,澳大利亚,Australia,现代澳大利亚,Contemporary Australia,1986,,,,main,,《澳大利亚法案》之后的现代国家阶段,The modern Australian state since the Australia Act 1986,堪培拉,Canberra,#16a34a,6,TRUE

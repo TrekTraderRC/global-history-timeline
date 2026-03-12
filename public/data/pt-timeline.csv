@@ -1,0 +1,14 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+pt_lusitanian,Europe,pt,葡萄牙,Portugal,卢西塔尼亚部族时期,Lusitanian Tribal Period,-1000,-138,,863,main,,罗马征服前的伊比利亚西部部族阶段,The tribal phase of western Iberia before Roman conquest,多中心,Multiple Centers,#22c55e,1,FALSE
+pt_roman_lusitania,Europe,pt,葡萄牙,Portugal,罗马卢西塔尼亚,Roman Lusitania,-138,409,,548,main,,葡萄牙地区并入罗马世界的时期,The period when Portuguese lands were integrated into the Roman world,梅里达 / 奥利西波,Merida / Olisipo,#38bdf8,2,FALSE
+pt_suebi,Europe,pt,葡萄牙,Portugal,苏维汇王国,Kingdom of the Suebi,409,585,,177,main,,伊比利亚西北部的早期日耳曼王国,An early Germanic kingdom in northwestern Iberia,布拉加,Braga,#8b5cf6,3,FALSE
+pt_visigothic,Europe,pt,葡萄牙,Portugal,西哥特统治时期,Visigothic Iberia in Portugal,585,711,,127,main,,葡萄牙地区纳入西哥特王国的时期,The period when Portuguese lands were incorporated into the Visigothic kingdom,托莱多,Toledo,#8b5cf6,4,FALSE
+pt_al_andalus,Europe,pt,葡萄牙,Portugal,安达卢斯葡萄牙,Al-Andalus in Portugal,711,1249,,539,parallel,,穆斯林统治葡萄牙南部和中部地区的时期,The period of Muslim rule in southern and central Portugal,里斯本 / 西尔维什,Lisbon / Silves,#16a34a,5,FALSE
+pt_county,Europe,pt,葡萄牙,Portugal,葡萄牙伯国,County of Portugal,868,1139,,272,main,,葡萄牙王国形成前的边疆伯国,The frontier county preceding the kingdom of Portugal,吉马良斯 / 科英布拉,Guimaraes / Coimbra,#f59e0b,6,FALSE
+pt_kingdom,Europe,pt,葡萄牙,Portugal,葡萄牙王国,Kingdom of Portugal,1139,1910,,772,main,,独立后的葡萄牙王国,The independent Kingdom of Portugal,科英布拉 / 里斯本,Coimbra / Lisbon,#dc2626,7,FALSE
+pt_age_of_discovery,Europe,pt,葡萄牙,Portugal,大航海时代葡萄牙,Portugal in the Age of Discovery,1415,1580,,166,parallel,,葡萄牙海上扩张与殖民帝国时期,Portugal's maritime expansion and colonial empire,Lisbon,Lisbon,#06b6d4,8,FALSE
+pt_iberian_union,Europe,pt,葡萄牙,Portugal,伊比利亚联盟,Iberian Union,1580,1640,,61,parallel,,葡萄牙与西班牙同君联邦时期,The period of dynastic union with Spain,Lisbon / Madrid,Lisbon / Madrid,#64748b,9,FALSE
+pt_restored_kingdom,Europe,pt,葡萄牙,Portugal,复国后的葡萄牙,Restored Kingdom of Portugal,1640,1910,,271,main,,复国战争后恢复独立王国的时期,The restored independent kingdom after 1640,Lisbon,Lisbon,#dc2626,10,FALSE
+pt_first_republic,Europe,pt,葡萄牙,Portugal,葡萄牙第一共和国,First Portuguese Republic,1910,1926,,17,main,,推翻王朝后的共和国,A republic established after the fall of the monarchy,Lisbon,Lisbon,#ef4444,11,FALSE
+pt_estado_novo,Europe,pt,葡萄牙,Portugal,新国家时期,Estado Novo,1933,1974,,42,main,,萨拉查及其继承者的威权体制,The authoritarian regime of Salazar and his successors,Lisbon,Lisbon,#111827,12,FALSE
+pt_modern,Europe,pt,葡萄牙,Portugal,现代葡萄牙,Modern Portugal,1974,,9,,main,,康乃馨革命后的现代葡萄牙,The modern Portuguese state after the Carnation Revolution,Lisbon,Lisbon,#16a34a,13,TRUE

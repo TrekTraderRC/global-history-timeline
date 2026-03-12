@@ -1,0 +1,31 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+in_indus,asia,in,印度,India,印度河流域文明,Indus Valley Civilization,-3300,-1700,,1601,main,,南亚最早的城市文明之一,One of the earliest urban civilizations in South Asia,哈拉帕 / 摩亨佐-达罗,Harappa / Mohenjo-daro,#f59e0b,1,FALSE
+in_post_indus,asia,in,印度,India,后印度河流域时期,Post-Indus Transitional Period,-1700,-1500,,201,main,,印度河文明衰落后的过渡阶段,A transitional phase after the decline of the Indus civilization,,,#f59e0b,2,FALSE
+in_vedic,asia,in,印度,India,吠陀文明,Vedic Civilization,-1500,-500,,1001,main,,早期印度文明与宗教传统形成阶段,A formative period of early Indian civilization and religious tradition,,,#f59e0b,3,FALSE
+in_mahajanapadas,asia,in,印度,India,列国时代,Mahajanapada Period,-600,-300,,301,parallel,,多个区域性国家并立时期,An era of multiple regional states,,,#f59e0b,4,FALSE
+in_nanda,asia,in,印度,India,难陀王朝,Nanda Dynasty,-424,-321,,104,parallel,,孔雀王朝之前的重要王朝,An important dynasty preceding the Mauryas,巴特那,Pataliputra,#f59e0b,5,FALSE
+in_maurya,asia,in,印度,India,孔雀王朝,Maurya Empire,-322,-185,,138,main,,早期统一性帝国,Early imperial unification in India,巴特那,Pataliputra,#f59e0b,6,FALSE
+in_satavahana,asia,in,印度,India,百乘王朝,Satavahana Dynasty,-230,220,,451,parallel,,南印度和德干地区重要王朝,A major dynasty in the Deccan and southern India,普拉蒂什塔那,Pratishthana,#f59e0b,7,FALSE
+in_shunga,asia,in,印度,India,巽伽王朝,Shunga Dynasty,-185,-75,,111,parallel,,孔雀王朝之后的北印度政权,A northern Indian dynasty after the Mauryas,巴特那 / 毗提沙,Pataliputra / Vidisha,#f59e0b,8,FALSE
+in_kanva,asia,in,印度,India,甘婆王朝,Kanva Dynasty,-75,-30,,46,parallel,,巽伽之后的短期王朝,A short-lived dynasty following the Shungas,巴特那,Pataliputra,#f59e0b,9,FALSE
+in_kushan,asia,in,印度,India,贵霜帝国,Kushan Empire,30,375,,346,parallel,,连接中亚与印度的重要帝国,A major empire linking Central Asia and India,普鲁沙布拉,Purushapura,#f59e0b,10,FALSE
+in_gupta,asia,in,印度,India,笈多王朝,Gupta Empire,319,550,,232,main,,古典印度黄金时代,A classical golden age of India,巴特那 / 乌阇衍那,Pataliputra / Ujjain,#f59e0b,11,FALSE
+in_chalukya,asia,in,印度,India,遮娄其王朝,Chalukya Dynasty,543,753,,211,parallel,,德干地区重要王朝,A major dynasty in the Deccan,巴达米,Badami,#f59e0b,12,FALSE
+in_harsha,asia,in,印度,India,戒日王朝,Empire of Harsha,606,647,,42,parallel,,北印度短暂统一时期,A brief period of northern Indian unification,卡瑙杰,Kannauj,#f59e0b,13,FALSE
+in_karkota,asia,in,印度,India,卡尔科塔王朝,Karkota Dynasty,625,885,,261,parallel,,克什米尔地区的重要王朝,A major dynasty in Kashmir,帕里哈萨普拉,Parihasapura,#f59e0b,14,FALSE
+in_tripartite,asia,in,印度,India,三国相争,Tripartite Struggle,760,973,,214,parallel,,多方争夺北印度霸权时期,A period of multi-sided struggle for control of northern India,多中心,Multiple Centers,#f59e0b,15,FALSE
+in_chola,asia,in,印度,India,朱罗王朝,Chola Dynasty,848,1251,,404,parallel,,南印度海洋强权,A powerful maritime dynasty in South India,坦贾武尔 / 甘吉布勒姆,Thanjavur / Gangaikonda Cholapuram,#f59e0b,16,FALSE
+in_later_chalukya,asia,in,印度,India,第二遮娄其王朝,Later Chalukya Dynasty,973,1187,,215,parallel,,后期遮娄其政权,Later Chalukya rule in the Deccan,卡利亚尼,Kalyani,#f59e0b,17,FALSE
+in_delhi_sultanate,asia,in,印度,India,德里苏丹国,Delhi Sultanate,1206,1526,,321,main,,伊斯兰政权在北印度的统治阶段,Islamic rule in northern India,德里,Delhi,#f59e0b,18,FALSE
+in_pandya,asia,in,印度,India,潘地亚王朝,Pandya Dynasty,1251,1323,,73,parallel,,南印度地方王朝,A regional dynasty in South India,马杜赖,Madurai,#f59e0b,19,FALSE
+in_vijayanagara,asia,in,印度,India,毗奢耶那伽罗王朝,Vijayanagara Empire,1336,1646,,311,main,,南印度后期重要帝国,A major later empire in South India,亨比,Hampi,#f59e0b,20,FALSE
+in_mughal_1,asia,in,印度,India,莫卧儿王朝,Mughal Empire (Early Phase),1526,1540,,15,main,in_mughal,莫卧儿帝国建立初期,Early phase of the Mughal Empire,阿格拉,Agra,#f59e0b,21,FALSE
+in_sur,asia,in,印度,India,苏尔王朝,Sur Empire,1540,1556,,17,parallel,,莫卧儿短暂中断时期,A brief interruption of Mughal rule,德里 / 萨斯拉姆,Delhi / Sasaram,#f59e0b,22,FALSE
+in_mughal_2,asia,in,印度,India,莫卧儿王朝,Mughal Empire (Restored Phase),1556,1707,,152,main,in_mughal,莫卧儿帝国恢复并扩张时期,Restored and expanded phase of the Mughal Empire,阿格拉 / 德里,Agra / Delhi,#f59e0b,23,FALSE
+in_maratha,asia,in,印度,India,马拉塔帝国,Maratha Empire,1674,1818,,145,parallel,,莫卧儿衰落后兴起的区域强权,A major regional power after Mughal decline,浦那,Pune,#f59e0b,24,FALSE
+in_mysore,asia,in,印度,India,迈索尔王国,Kingdom of Mysore,1760,1799,,40,parallel,,南印度重要王国,An important kingdom in South India,迈索尔,Mysore,#f59e0b,25,FALSE
+in_eic,asia,in,印度,India,东印度公司,East India Company Rule,1757,1858,,102,parallel,,公司殖民统治阶段,The period of Company rule,加尔各答,Calcutta,#f59e0b,26,FALSE
+in_sikh,asia,in,印度,India,锡克帝国,Sikh Empire,1799,1849,,51,parallel,,旁遮普地区帝国,A major empire in Punjab,拉合尔,Lahore,#f59e0b,27,FALSE
+in_rebellion_1857,asia,in,印度,India,大起义,Indian Rebellion of 1857,1857,1858,,2,parallel,,反抗殖民统治的大规模起义,A major uprising against colonial rule,多中心,Multiple Centers,#f59e0b,28,FALSE
+in_british_raj,asia,in,印度,India,英属印度,British Raj,1858,1947,,89,main,,英国王室直接统治印度时期,The period of direct British Crown rule in India,加尔各答 / 新德里,Calcutta / New Delhi,#f59e0b,29,FALSE
+in_india_modern,asia,in,印度,India,印度,Republic of India,1947,,,,main,,现代印度国家,Modern independent India,新德里,New Delhi,#f59e0b,30,TRUE

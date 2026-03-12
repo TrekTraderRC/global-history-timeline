@@ -1,0 +1,20 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+uk_prehistoric,europe,uk,英国,Britain / UK,旧石器时代,Prehistoric Britain,-2000,-55,,,main,,罗马征服前的不列颠早期阶段,Early Britain before Roman conquest,,,#6366f1,1,FALSE
+uk_roman,europe,uk,英国,Britain / UK,罗马时代,Roman Britain,-55,449,,505,main,,罗马统治不列颠时期,The Roman period in Britain,伦敦,London,#6366f1,2,FALSE
+uk_heptarchy,europe,uk,英国,Britain / UK,七国时代,Heptarchy,449,1016,13,568,main,,盎格鲁-撒克逊七国并立时期,The Anglo-Saxon era of multiple kingdoms,温彻斯特 / 其他,Winchester / Others,#6366f1,3,FALSE
+uk_danish,europe,uk,英国,Britain / UK,丹麦王朝,House of Denmark,1016,1043,13,28,main,,丹麦系君主统治时期,Danish royal rule in England,伦敦,London,#6366f1,4,FALSE
+uk_wessex_restored,europe,uk,英国,Britain / UK,威塞克斯王朝复辟,Restored House of Wessex,1043,1066,13,24,main,,本土王朝短暂恢复,A brief restoration of native rule,伦敦,London,#6366f1,5,FALSE
+uk_norman,europe,uk,英国,Britain / UK,诺曼王朝,Norman Dynasty,1066,1153,13,88,main,,诺曼征服后的王朝阶段,The dynasty following the Norman Conquest,伦敦,London,#6366f1,6,FALSE
+uk_angevin,europe,uk,英国,Britain / UK,安茹王朝,Angevin Dynasty,1154,1485,13,332,main,,中世纪晚期重要王朝阶段,A major dynastic phase in the later Middle Ages,伦敦,London,#6366f1,7,FALSE
+uk_tudor,europe,uk,英国,Britain / UK,都铎王朝,Tudor Dynasty,1485,1603,15,119,main,,宗教改革与国家强化时期,An era of Reformation and state consolidation,伦敦,London,#6366f1,8,FALSE
+uk_stuart,europe,uk,英国,Britain / UK,斯图亚特王朝,Stuart Dynasty,1603,1714,15,112,main,,联王统治与宪政冲突时期,An era of dynastic union and constitutional conflict,伦敦,London,#6366f1,9,FALSE
+uk_commonwealth,europe,uk,英国,Britain / UK,英格兰共和国,Commonwealth of England,1649,1707,15,59,parallel,,共和制实验阶段,The republican experiment in England,伦敦,London,#6366f1,10,FALSE
+uk_gb,europe,uk,英国,Britain / UK,大不列颠联合王国,Kingdom of Great Britain,1707,1800,3400,94,main,,英格兰与苏格兰正式合并后的国家,The state formed after the formal union of England and Scotland,伦敦,London,#6366f1,11,FALSE
+uk_gb_ireland,europe,uk,英国,Britain / UK,大不列颠及爱尔兰联合王国,United Kingdom of Great Britain and Ireland,1800,1922,3400,123,main,,包含爱尔兰的联合王国时期,The UK including Ireland,伦敦,London,#6366f1,12,FALSE
+uk_british_empire,europe,uk,英国,Britain / UK,大英帝国,British Empire,1707,1949,3400,243,parallel,,全球殖民扩张时期,The era of global imperial expansion,伦敦,London,#6366f1,13,FALSE
+uk_victorian,europe,uk,英国,Britain / UK,维多利亚时代,Victorian Era,1837,1900,3400,64,parallel,,工业化与帝国高峰时期,The high age of industrialization and empire,伦敦,London,#6366f1,14,FALSE
+uk_edward_vii,europe,uk,英国,Britain / UK,爱德华七世,Edward VII,1901,1910,3400,10,parallel,,爱德华七世在位时期,The reign of Edward VII,伦敦,London,#6366f1,15,FALSE
+uk_george_v,europe,uk,英国,Britain / UK,乔治五世,George V,1910,1936,3400,27,parallel,,乔治五世在位时期,The reign of George V,伦敦,London,#6366f1,16,FALSE
+uk_george_vi,europe,uk,英国,Britain / UK,乔治六世,George VI,1936,1952,3400,17,parallel,,乔治六世在位时期,The reign of George VI,伦敦,London,#6366f1,17,FALSE
+uk_elizabeth_ii,europe,uk,英国,Britain / UK,伊丽莎白二世,Elizabeth II,1952,2022,244,71,main,,战后英国长期稳定君主时期,The long postwar reign of Elizabeth II,伦敦,London,#6366f1,18,FALSE
+uk_charles_iii,europe,uk,英国,Britain / UK,查尔斯三世,Charles III,2022,,244,,main,,现任英国君主,The current monarch of the United Kingdom,伦敦,London,#6366f1,19,TRUE

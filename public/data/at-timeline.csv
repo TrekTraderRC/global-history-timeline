@@ -1,0 +1,12 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+at_roman_provinces,europe,at,奥地利,Austria,罗马行省时期,Roman Provinces in Austria,-15,488,,504,main,,诺里库姆与潘诺尼亚等罗马行省阶段,The Roman provincial phase in Noricum and Pannonia,温多博纳 / 卡农图姆,Vindobona / Carnuntum,#38bdf8,1,FALSE
+at_bavarian_marches,europe,at,奥地利,Austria,巴伐利亚边区时期,Bavarian Marches,488,976,,489,main,,早期德意志边区与东部扩展阶段,Early German frontier expansion in the east,梅尔克 / 雷根斯堡,Melk / Regensburg,#22c55e,2,FALSE
+at_babenberg,europe,at,奥地利,Austria,巴本堡王朝,Babenberg Austria,976,1246,,271,main,,奥地利公国形成的重要阶段,A major phase in the formation of the Austrian duchy,维也纳 / 梅尔克,Vienna / Melk,#f59e0b,3,FALSE
+at_habsburg_early,europe,at,奥地利,Austria,哈布斯堡奥地利,Habsburg Austria,1278,1804,,527,main,,哈布斯堡长期统治下的奥地利核心,The Austrian core under long Habsburg rule,维也纳,Vienna,#dc2626,4,FALSE
+at_hre_parallel,europe,at,奥地利,Austria,神圣罗马帝国框架,Holy Roman Empire Framework,962,1806,,845,parallel,,奥地利长期处于神圣罗马帝国框架内,Austria within the Holy Roman imperial framework,维也纳 / 多城,Vienna / Multiple Cities,#8b5cf6,5,FALSE
+at_austrian_empire,europe,at,奥地利,Austria,奥地利帝国,Austrian Empire,1804,1867,,64,main,,拿破仑战争后形成的帝国体制,The imperial structure formed in the Napoleonic era,维也纳,Vienna,#ef4444,6,FALSE
+at_austria_hungary,europe,at,奥地利,Austria,奥匈帝国,Austria-Hungary,1867,1918,,52,main,,中欧多民族帝国,The multiethnic empire of Central Europe,维也纳 / 布达佩斯,Vienna / Budapest,#f97316,7,FALSE
+at_first_republic,europe,at,奥地利,Austria,奥地利第一共和国,First Austrian Republic,1919,1934,,16,main,,帝国解体后的共和国,The republic after the collapse of the empire,维也纳,Vienna,#ef4444,8,FALSE
+at_austrofascism,europe,at,奥地利,Austria,奥地利法团国,Austrofascist Austria,1934,1938,,5,parallel,,两战之间的威权体制,The authoritarian interwar regime,维也纳,Vienna,#111827,9,FALSE
+at_anschluss,europe,at,奥地利,Austria,德奥合并时期,Anschluss and Nazi Rule in Austria,1938,1945,,8,parallel,,纳粹德国统治下的奥地利,Austria under Nazi Germany,维也纳,Vienna,#64748b,10,FALSE
+at_second_republic,europe,at,奥地利,Austria,奥地利第二共和国,Second Austrian Republic,1945,,,,main,,现代奥地利共和国,The modern Austrian republic,维也纳,Vienna,#16a34a,11,TRUE

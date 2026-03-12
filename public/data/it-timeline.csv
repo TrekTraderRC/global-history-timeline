@@ -1,0 +1,13 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+it_etruscan_italy,europe,it,意大利,Italy,伊特鲁里亚与古意大利,Etruscan and Ancient Italy,-900,-509,,392,main,,罗马崛起前意大利半岛多文明并存时期,The multicultural Italian peninsula before Rome,多中心,Multiple Centers,#22c55e,1,FALSE
+it_roman_republic,europe,it,意大利,Italy,罗马共和国,Roman Republic,-509,-27,,483,main,,罗马从城邦成长为地中海霸权,The rise of Rome from city-state to Mediterranean hegemon,罗马,Rome,#f59e0b,2,FALSE
+it_roman_empire,europe,it,意大利,Italy,罗马帝国,Roman Empire,-27,476,,504,main,,以意大利为核心的古典帝国,The classical empire centered on Italy,罗马 / 拉文纳,Rome / Ravenna,#ef4444,3,FALSE
+it_post_roman_transition,europe,it,意大利,Italy,后西罗马过渡时期,Post-Western Roman Transition in Italy,476,568,,93,main,,西罗马灭亡后至伦巴第王国建立前的过渡阶段,The transitional period between the fall of the Western Roman Empire and the rise of the Lombards,拉文纳 / 多中心,Ravenna / Multiple Centers,#64748b,4,FALSE
+it_ostrogothic,europe,it,意大利,Italy,东哥特王国,Ostrogothic Kingdom of Italy,493,553,,61,parallel,,西罗马灭亡后的意大利王国,The kingdom in Italy after the fall of the Western Roman Empire,拉文纳,Ravenna,#64748b,5,FALSE
+it_byzantine_italy,europe,it,意大利,Italy,拜占庭意大利,Byzantine Italy,553,751,,199,parallel,,拜占庭在意大利部分地区的统治,Byzantine rule in parts of Italy,拉文纳,Ravenna,#8b5cf6,6,FALSE
+it_lombard,europe,it,意大利,Italy,伦巴第王国,Kingdom of the Lombards,568,774,,207,main,,中世纪早期意大利北部主导政权,A dominant early medieval power in northern Italy,帕维亚,Pavia,#22c55e,7,FALSE
+it_papal_states,europe,it,意大利,Italy,教皇国,Papal States,756,1870,,1115,parallel,,教廷在意大利中部的长期世俗统治,The long temporal rule of the papacy in central Italy,罗马,Rome,#eab308,8,FALSE
+it_city_states,europe,it,意大利,Italy,城邦与诸邦时代,Italian City-States and Regional States,1000,1861,,862,main,,意大利长期分裂为多个城邦和地区国家,The long era of fragmented city-states and regional powers,佛罗伦萨 / 威尼斯 / 米兰等,Florence / Venice / Milan etc.,#06b6d4,9,FALSE
+it_kingdom_italy,europe,it,意大利,Italy,意大利王国,Kingdom of Italy,1861,1946,,86,main,,统一后的意大利王国,The unified Kingdom of Italy,都灵 / 佛罗伦萨 / 罗马,Turin / Florence / Rome,#dc2626,10,FALSE
+it_fascist,europe,it,意大利,Italy,法西斯意大利,Fascist Italy,1922,1943,,22,parallel,,墨索里尼统治时期,The era of Mussolini's rule,罗马,Rome,#111827,11,FALSE
+it_republic,europe,it,意大利,Italy,意大利共和国,Italian Republic,1946,,,,main,,现行意大利共和国,The modern Italian republic,罗马,Rome,#16a34a,12,TRUE

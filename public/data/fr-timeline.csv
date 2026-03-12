@@ -1,0 +1,18 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+fr_celtic_gaul,europe,fr,法国,France,凯尔特高卢,Celtic Gaul,-600,-51,,550,main,,罗马征服前的高卢部族世界,Gaul before Roman conquest,多中心,Multiple Centers,#22c55e,1,FALSE
+fr_roman_gaul,europe,fr,法国,France,罗马高卢,Roman Gaul,-51,486,,538,main,,高卢并入罗马世界的时期,The period when Gaul was integrated into the Roman world,卢格敦 / 特里尔,Lugdunum / Trier,#38bdf8,2,FALSE
+fr_frankish_kingdom,europe,fr,法国,France,法兰克王国,Frankish Kingdom,486,843,,358,main,,法兰克人在高卢建立王国,The Frankish kingdom in Gaul,图尔奈 / 巴黎 / 亚琛,Tournai / Paris / Aachen,#f59e0b,3,FALSE
+fr_carolingian,europe,fr,法国,France,加洛林帝国,Carolingian Empire,800,888,,89,parallel,,查理曼时代的西欧帝国,The empire of Charlemagne and his successors,亚琛,Aachen,#eab308,4,FALSE
+fr_west_francia,europe,fr,法国,France,西法兰克王国,West Francia,843,987,,145,main,,法国王国的前身,The predecessor state of the Kingdom of France,拉昂 / 巴黎,Laon / Paris,#f97316,5,FALSE
+fr_capetian,europe,fr,法国,France,卡佩王朝,Capetian France,987,1328,,342,main,,中世纪法国王权巩固阶段,The consolidation of medieval French monarchy,巴黎,Paris,#2563eb,6,FALSE
+fr_valois,europe,fr,法国,France,瓦卢瓦王朝,Valois France,1328,1589,,262,main,,百年战争及文艺复兴时期法国,France during the Hundred Years' War and Renaissance,巴黎,Paris,#2563eb,7,FALSE
+fr_bourbon_ancien,europe,fr,法国,France,波旁王朝（旧制度）,Bourbon France (Ancien Régime),1589,1792,,204,main,,法国旧制度与绝对王权时期,France under the Ancien Régime and absolute monarchy,巴黎 / 凡尔赛,Paris / Versailles,#dc2626,8,FALSE
+fr_first_republic,europe,fr,法国,France,法兰西第一共和国,French First Republic,1792,1804,,13,main,,法国大革命后的共和国,The republic after the French Revolution,巴黎,Paris,#ef4444,9,FALSE
+fr_first_empire,europe,fr,法国,France,法兰西第一帝国,First French Empire,1804,1814,,11,main,,拿破仑帝国时期,The Napoleonic imperial era,巴黎,Paris,#f59e0b,10,FALSE
+fr_restoration_july,europe,fr,法国,France,复辟与七月王朝,Restoration and July Monarchy,1814,1848,,35,main,,波旁复辟与奥尔良王朝阶段,The Bourbon Restoration and July Monarchy,巴黎,Paris,#8b5cf6,11,FALSE
+fr_second_republic,europe,fr,法国,France,法兰西第二共和国,French Second Republic,1848,1852,,5,main,,短暂的共和过渡阶段,A brief republican transition,巴黎,Paris,#ef4444,12,FALSE
+fr_second_empire,europe,fr,法国,France,法兰西第二帝国,Second French Empire,1852,1870,,19,main,,拿破仑三世时期,The era of Napoleon III,巴黎,Paris,#f59e0b,13,FALSE
+fr_third_republic,europe,fr,法国,France,法兰西第三共和国,French Third Republic,1870,1940,,71,main,,近代法国长期共和国阶段,A long modern republican phase,巴黎,Paris,#ef4444,14,FALSE
+fr_vichy,europe,fr,法国,France,维希法国,Vichy France,1940,1944,,5,parallel,,二战中的亲德政权,The collaborationist regime during World War II,维希,Vichy,#64748b,15,FALSE
+fr_fourth_republic,europe,fr,法国,France,法兰西第四共和国,French Fourth Republic,1946,1958,,13,main,,战后第四共和国,The postwar Fourth Republic,巴黎,Paris,#ef4444,16,FALSE
+fr_fifth_republic,europe,fr,法国,France,法兰西第五共和国,French Fifth Republic,1958,,,,main,,现行法国共和国体制,The current French republican system,巴黎,Paris,#dc2626,17,TRUE

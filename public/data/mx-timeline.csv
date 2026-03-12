@@ -1,0 +1,17 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+mx_olmec,americas,mx,墨西哥,Mexico,奥尔梅克文明,Olmec Civilization,-1500,-400,,1101,main,,中美洲最早的重要文明之一,One of the earliest major civilizations in Mesoamerica,圣洛伦索 / 拉文塔,San Lorenzo / La Venta,#16a34a,2,FALSE
+mx_late_preclassic,americas,mx,墨西哥,Mexico,前古典晚期中美洲,Late Preclassic Mesoamerica in Mexico,-400,-100,,301,parallel,,奥尔梅克之后、特奥蒂瓦坎崛起之前的过渡阶段,The transitional phase between the Olmec world and the rise of Teotihuacan,多中心,Multiple Centers,#84cc16,3,FALSE
+mx_teotihuacan,americas,mx,墨西哥,Mexico,特奥蒂瓦坎,Teotihuacan,-100,550,,651,parallel,,中部高原的重要城市文明,A major urban civilization of central Mexico,特奥蒂瓦坎,Teotihuacan,#38bdf8,3,FALSE
+mx_maya,americas,mx,墨西哥,Mexico,玛雅文明（墨西哥区域）,Maya Civilization (Mexican Region),-200,1697,,1898,parallel,,玛雅文明在尤卡坦及南部墨西哥的延续,Maya civilization in Yucatan and southern Mexico,奇琴伊察 / 玛雅潘等,Chichen Itza / Mayapan etc.,#84cc16,4,FALSE
+mx_toltec,americas,mx,墨西哥,Mexico,托尔特克,Toltec Civilization,900,1168,,269,parallel,,中部墨西哥的重要后古典文明,A major Postclassic civilization in central Mexico,图拉,Tula,#f59e0b,5,FALSE
+mx_aztec,americas,mx,墨西哥,Mexico,阿兹特克帝国,Aztec Empire,1428,1521,,94,main,,西班牙征服前中部墨西哥最强政权,The dominant polity in central Mexico before Spanish conquest,特诺奇蒂特兰,Tenochtitlan,#dc2626,6,FALSE
+mx_new_spain,americas,mx,墨西哥,Mexico,新西班牙总督区,Viceroyalty of New Spain,1535,1821,,287,main,,西班牙殖民统治时期,The period of Spanish colonial rule,墨西哥城,Mexico City,#64748b,7,FALSE
+mx_independence,americas,mx,墨西哥,Mexico,墨西哥独立战争,Mexican War of Independence,1810,1821,,12,main,,脱离西班牙统治的战争,The war for independence from Spain,多洛雷斯 / 墨西哥城,Dolores / Mexico City,#ef4444,8,FALSE
+mx_first_empire,americas,mx,墨西哥,Mexico,墨西哥第一帝国,First Mexican Empire,1821,1823,,3,main,,独立后的短暂帝国,A brief empire after independence,Mexico City,Mexico City,#f97316,9,FALSE
+mx_first_republic,americas,mx,墨西哥,Mexico,墨西哥第一共和国,First Mexican Republic,1824,1864,,41,main,,19世纪前期的联邦共和国,The early federal republic of Mexico,Mexico City,Mexico City,#2563eb,10,FALSE
+mx_second_empire,americas,mx,墨西哥,Mexico,墨西哥第二帝国,Second Mexican Empire,1864,1867,,4,parallel,,法国干预下的短暂帝国,The short-lived empire under French intervention,Mexico City,Mexico City,#f97316,11,FALSE
+mx_restored_republic,americas,mx,墨西哥,Mexico,复辟共和国,Restored Republic,1867,1876,,10,main,,第二帝国结束后的共和国恢复阶段,The restored republic after the fall of the Second Empire,Mexico City,Mexico City,#2563eb,12,FALSE
+mx_porfiriato,americas,mx,墨西哥,Mexico,迪亚斯时期,Porfiriato,1876,1911,,36,main,,长期威权现代化阶段,A long authoritarian modernization phase,Mexico City,Mexico City,#111827,13,FALSE
+mx_revolution,americas,mx,墨西哥,Mexico,墨西哥革命,Mexican Revolution,1910,1920,,11,main,,现代墨西哥政治重建的革命阶段,The revolutionary phase that reshaped modern Mexico,Mexico City,Mexico City,#dc2626,14,FALSE
+mx_postrevolutionary,americas,mx,墨西哥,Mexico,革命后国家,Post-Revolutionary Mexico,1920,2000,,81,main,,革命后制度化与国家建设阶段,The phase of post-revolutionary state-building and institutionalization,Mexico City,Mexico City,#22c55e,15,FALSE
+mx_contemporary,americas,mx,墨西哥,Mexico,当代墨西哥,Contemporary Mexico,2000,,,,main,,21世纪以来的现代墨西哥,The modern Mexican state in the 21st century,Mexico City,Mexico City,#16a34a,16,TRUE

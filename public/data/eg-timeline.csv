@@ -1,0 +1,23 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+eg_predynastic,africa,eg,埃及,Egypt,前王朝时期,Predynastic Egypt,-4000,-3100,,2901,main,,古埃及国家形成前的文化阶段,The cultural phase before the formation of the Egyptian state,奈加达 / 提尼斯,Naqada / Thinis,#eab308,1,FALSE
+eg_early_dynastic,africa,eg,埃及,Egypt,早王朝时期,Early Dynastic Period,-3100,-2686,,415,main,,埃及统一与最早王朝建立时期,The period of Egyptian unification and the first dynasties,提尼斯 / 孟斐斯,Thinis / Memphis,#eab308,2,FALSE
+eg_old_kingdom,africa,eg,埃及,Egypt,古王国,Old Kingdom,-2686,-2181,,506,main,,金字塔时代,The age of the pyramids,孟斐斯,Memphis,#f59e0b,3,FALSE
+eg_first_intermediate,africa,eg,埃及,Egypt,第一中间期,First Intermediate Period,-2181,-2055,,127,parallel,,中央权力衰落与地方割据时期,A period of decentralization and regional fragmentation,赫拉克利奥坡里 / 底比斯,Herakleopolis / Thebes,#f97316,4,FALSE
+eg_middle_kingdom,africa,eg,埃及,Egypt,中王国,Middle Kingdom,-2055,-1650,,406,main,,重新统一后的稳定王国,A reunified and stable Egyptian kingdom,底比斯 / 伊特陶伊,Thebes / Itjtawy,#f59e0b,5,FALSE
+eg_second_intermediate,africa,eg,埃及,Egypt,第二中间期,Second Intermediate Period,-1650,-1550,,101,parallel,,喜克索斯与多政权并立时期,A period of Hyksos rule and multiple rival polities,阿瓦里斯 / 底比斯,Avaris / Thebes,#f97316,6,FALSE
+eg_new_kingdom,africa,eg,埃及,Egypt,新王国,New Kingdom,-1550,-1069,,482,main,,古埃及帝国时代,The imperial age of ancient Egypt,底比斯 / 阿玛尔那,Thebes / Amarna,#ef4444,7,FALSE
+eg_third_intermediate,africa,eg,埃及,Egypt,第三中间期,Third Intermediate Period,-1069,-664,,406,parallel,,后王朝分裂与外来势力介入时期,A period of dynastic division and external intervention,塔尼斯 / 底比斯 / 布巴斯提斯,Tanis / Thebes / Bubastis,#f97316,8,FALSE
+eg_late_period,africa,eg,埃及,Egypt,后王朝时期,Late Period of Ancient Egypt,-664,-332,,333,main,,本土与外来王朝交替统治阶段,A phase of alternating native and foreign dynasties,赛易斯 / 孟斐斯,Sais / Memphis,#dc2626,9,FALSE
+eg_ptolemaic,africa,eg,埃及,Egypt,托勒密王朝,Ptolemaic Egypt,-305,-30,,276,main,,希腊化时代的埃及王国,The Hellenistic kingdom in Egypt,亚历山大港,Alexandria,#38bdf8,10,FALSE
+eg_roman,africa,eg,埃及,Egypt,罗马—拜占庭时期,Roman and Byzantine Egypt,-30,641,,672,main,,埃及成为罗马与拜占庭帝国行省的时期,Egypt as a province of the Roman and Byzantine empires,亚历山大港 / 福斯塔特,Alexandria / Fustat,#64748b,11,FALSE
+eg_rashidun,africa,eg,埃及,Egypt,正统哈里发时期,Rashidun Egypt,641,661,,21,parallel,,阿拉伯征服后的早期伊斯兰统治,Early Islamic rule after the Arab conquest,福斯塔特,Fustat,#facc15,12,FALSE
+eg_umayyad,africa,eg,埃及,Egypt,倭马亚时期,Umayyad Egypt,661,750,,90,parallel,,倭马亚哈里发治下的埃及,Egypt under the Umayyad Caliphate,福斯塔特,Fustat,#eab308,13,FALSE
+eg_abbasid,africa,eg,埃及,Egypt,阿拔斯时期,Abbasid Egypt,750,969,,220,parallel,,阿拔斯哈里发治下的埃及,Egypt under the Abbasid Caliphate,福斯塔特 / 开罗前身,Fustat,#ca8a04,14,FALSE
+eg_fatimid,africa,eg,埃及,Egypt,法蒂玛王朝,Fatimid Caliphate in Egypt,969,1171,,203,main,,开罗建立与什叶派法蒂玛统治,The Fatimid era and the founding of Cairo,开罗,Cairo,#8b5cf6,15,FALSE
+eg_ayyubid,africa,eg,埃及,Egypt,阿尤布王朝,Ayyubid Egypt,1171,1250,,80,main,,萨拉丁建立的王朝,The dynasty founded by Saladin,开罗,Cairo,#22c55e,16,FALSE
+eg_mamluk,africa,eg,埃及,Egypt,马穆鲁克苏丹国,Mamluk Sultanate,1250,1517,,268,main,,中世纪后期埃及与东地中海强权,A major late medieval power in Egypt and the eastern Mediterranean,开罗,Cairo,#a855f7,17,FALSE
+eg_ottoman,africa,eg,埃及,Egypt,奥斯曼埃及,Ottoman Egypt,1517,1867,,351,main,,奥斯曼帝国治下的埃及,Egypt under Ottoman rule,开罗,Cairo,#94a3b8,18,FALSE
+eg_khedivate,africa,eg,埃及,Egypt,埃及赫迪夫国,Khedivate of Egypt,1867,1914,,48,main,,近代化与半独立时期,A period of modernization and semi-autonomous rule,开罗,Cairo,#06b6d4,19,FALSE
+eg_sultanate,africa,eg,埃及,Egypt,埃及苏丹国,Sultanate of Egypt,1914,1922,,9,main,,英国保护下的苏丹国,The sultanate under British protection,开罗,Cairo,#ef4444,20,FALSE
+eg_kingdom,africa,eg,埃及,Egypt,埃及王国,Kingdom of Egypt,1922,1953,,32,main,,形式独立后的王国阶段,The monarchy after formal independence,开罗,Cairo,#ef4444,21,FALSE
+eg_republic,africa,eg,埃及,Egypt,阿拉伯埃及共和国,Republic of Egypt,1953,,100,,main,,现代埃及共和国,The modern Egyptian republic,开罗,Cairo,#dc2626,22,TRUE

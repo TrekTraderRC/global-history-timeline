@@ -1,0 +1,8 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+ca_precontact,americas,ca,加拿大,Canada,前接触原住民世界,Pre-Contact Indigenous Canada,-1000,1534,,2535,parallel,,欧洲持续接触前的原住民社会结构,Indigenous societies before sustained European contact,多中心,Multiple Centers,#84cc16,3,FALSE
+ca_new_france,americas,ca,加拿大,Canada,新法兰西,New France,1534,1763,,230,main,,法国在北美建立的殖民体系,The French colonial system in North America,魁北克 / 蒙特利尔,Quebec / Montreal,#38bdf8,4,FALSE
+ca_british_north_america,americas,ca,加拿大,Canada,英属北美,British North America,1763,1867,,105,main,,英国接管后至联邦成立前的阶段,The period from British takeover to Confederation,魁北克 / 哈利法克斯 / 多伦多,Quebec / Halifax / Toronto,#64748b,5,FALSE
+ca_confederation,americas,ca,加拿大,Canada,加拿大联邦成立,Canadian Confederation,1867,1914,,48,main,,现代加拿大联邦的起点,The beginning of modern Canadian federal statehood,渥太华,Ottawa,#dc2626,6,FALSE
+ca_world_wars,americas,ca,加拿大,Canada,世界大战中的加拿大,Canada in the World Wars,1914,1945,,32,main,,加拿大逐步走向独立外交与国家成熟的时期,The period in which Canada moved toward autonomous diplomacy and state maturity,渥太华,Ottawa,#ef4444,7,FALSE
+ca_postwar,americas,ca,加拿大,Canada,战后加拿大,Postwar Canada,1945,1982,,38,main,,福利国家、多元文化与宪政发展阶段,"An era of welfare state growth, multiculturalism, and constitutional development",渥太华,Ottawa,#2563eb,8,FALSE
+ca_modern,americas,ca,加拿大,Canada,现代加拿大,Contemporary Canada,1982,,,,main,,1982年宪法法案以来的现代加拿大,"The modern Canadian state since the Constitution Act, 1982",渥太华,Ottawa,#16a34a,9,TRUE

@@ -1,0 +1,19 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+kr_gija_joseon,asia,kr,朝鲜半岛,Korea Peninsula,箕子朝鲜,Gija Joseon,-1120,-194,,927,main,,朝鲜半岛早期传说与古代政权阶段,A legendary and early ancient state phase on the Korean Peninsula,平壤,Pyongyang,#0ea5e9,1,FALSE
+kr_wiman_joseon,asia,kr,朝鲜半岛,Korea Peninsula,卫满朝鲜,Wiman Joseon,-194,-108,,87,main,,古朝鲜后期政权,Late phase of Gojoseon under Wiman,王险城,Wanggeom-seong,#0ea5e9,2,FALSE
+kr_three_han,asia,kr,朝鲜半岛,Korea Peninsula,三韩时代,Three Hans Period,-108,668,,777,parallel,,半岛南部多个部族联盟并存时期,An era of multiple confederacies in southern Korea,多中心,Multiple Centers,#38bdf8,3,FALSE
+kr_four_commanderies,asia,kr,朝鲜半岛,Korea Peninsula,汉四郡,Four Commanderies of Han,-108,313,,422,parallel,,汉朝在朝鲜半岛北部设立的郡县体系,Han commanderies established in northern Korea,乐浪,Lelang,#64748b,4,FALSE
+kr_buyeo,asia,kr,朝鲜半岛,Korea Peninsula,扶余国,Buyeo,-108,494,,603,parallel,,东北亚早期政权之一,An early state in Northeast Asia,扶余,Buyeo,#22c55e,5,FALSE
+kr_goguryeo,asia,kr,朝鲜半岛,Korea Peninsula,高句丽,Goguryeo,-37,668,,706,parallel,,三国之一 北方强国,One of the Three Kingdoms and a major northern power,国内城 / 平壤,Gungnae-seong / Pyongyang,#22c55e,6,FALSE
+kr_baekje,asia,kr,朝鲜半岛,Korea Peninsula,百济,Baekje,-18,660,,679,parallel,,三国之一 西南政权,One of the Three Kingdoms in the southwest,慰礼城 / 泗沘,Wiryeseong / Sabi,#f97316,7,FALSE
+kr_silla,asia,kr,朝鲜半岛,Korea Peninsula,新罗,Silla,-57,935,13,993,main,,三国之一 并最终统一大部半岛,One of the Three Kingdoms and later the unifier of most of the peninsula,金城,Gyeongju,#06b6d4,8,FALSE
+kr_tamna,asia,kr,朝鲜半岛,Korea Peninsula,耽罗,Tamna,-57,1402,,1460,parallel,,济州岛地方政权,A regional polity on Jeju Island,耽罗,Tamna,#14b8a6,9,FALSE
+kr_later_baekje,asia,kr,朝鲜半岛,Korea Peninsula,后百济,Later Baekje,892,936,,45,parallel,kr_later_three_kingdoms,后三国之一,One of the Later Three Kingdoms,完山州,Jeonju,#f97316,10,FALSE
+kr_later_silla,asia,kr,朝鲜半岛,Korea Peninsula,后新罗,Later Silla,901,918,,18,parallel,kr_later_three_kingdoms,后三国之一,One of the Later Three Kingdoms,金城,Gyeongju,#06b6d4,11,FALSE
+kr_goryeo,asia,kr,朝鲜半岛,Korea Peninsula,高丽王朝,Goryeo Dynasty,918,1392,22,475,main,,统一后形成的王朝阶段,The dynastic phase following reunification,开京,Kaegyeong,#8b5cf6,12,FALSE
+kr_joseon,asia,kr,朝鲜半岛,Korea Peninsula,朝鲜王朝,Joseon Dynasty,1392,1897,22,506,main,,前近代朝鲜王朝,The premodern Joseon dynasty,汉城,Hanseong,#ef4444,13,FALSE
+kr_korean_empire,asia,kr,朝鲜半岛,Korea Peninsula,大韩帝国,Korean Empire,1897,1910,22,14,main,,近代帝国阶段,The modern imperial phase of Korea,汉城,Hanseong,#ef4444,14,FALSE
+kr_japanese_rule,asia,kr,朝鲜半岛,Korea Peninsula,朝鲜日治时期,Japanese Rule in Korea,1910,1945,,36,parallel,,日本殖民统治时期,The period of Japanese colonial rule in Korea,京城,Keijo / Seoul,#64748b,15,FALSE
+kr_trusteeship,asia,kr,朝鲜半岛,Korea Peninsula,盟军托管时期,Allied Trusteeship Period,1945,1948,,4,parallel,,二战后过渡与分治形成时期,The transitional period after World War II leading to division,首尔 / 平壤,Seoul / Pyongyang,#64748b,16,FALSE
+kr_rok,asia,kr,朝鲜半岛,Korea Peninsula,大韩民国,Republic of Korea,1948,,10,,main,,1948年成立的南部现行政权,The southern state established in 1948,首尔,Seoul,#2563eb,17,TRUE
+kr_dprk,asia,kr,朝鲜半岛,Korea Peninsula,朝鲜民主主义人民共和国,Democratic People's Republic of Korea,1948,,12,,main,,1948年成立的北部现行政权,The northern state established in 1948,平壤,Pyongyang,#dc2626,18,TRUE

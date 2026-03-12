@@ -1,0 +1,42 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+cn_myth_era,asia,cn,中国,China,神话时代,Mythological Era,-4000,-2700,,1301,main,,上古神话时代,Mythological Era,,,#64748b,0,FALSE
+cn_five_emp,asia,cn,中国,China,五帝时代,The Era of the Five Emperors,-2700,-2070,50,631,main,cn_myth_era,上古传说时代,Legendary prehistoric age,,,#64748b,1,FALSE
+cn_xia,asia,cn,中国,China,夏,Xia Dynasty,-2070,-1600,100,471,main,,传统史学中的早期王朝之一,One of the earliest dynasties in traditional Chinese historiography,,,#f59e0b,2,FALSE
+cn_shang,asia,cn,中国,China,商,Shang Dynasty,-1600,-1046,100,555,main,,青铜文明高度发展 甲骨文成熟,High Bronze Age civilization with oracle bone inscriptions,殷,Yin,#ef4444,3,FALSE
+cn_western_zhou,asia,cn,中国,China,西周,Western Zhou Dynasty,-1046,-771,100,276,main,cn_zhou,周王朝前期,The early phase of the Zhou dynasty,镐京,Haojing,#84cc16,4,FALSE
+cn_eastern_zhou,asia,cn,中国,China,东周,Eastern Zhou Dynasty,-770,-256,220,515,main,cn_zhou,周王朝后期 含春秋战国,The later phase of the Zhou dynasty including the Spring and Autumn and Warring States periods,洛邑,Luoyi,#84cc16,5,FALSE
+cn_qin,asia,cn,中国,China,秦,Qin Dynasty,-306,-206,360,101,main,,统一帝国的奠基阶段,Foundational phase of imperial unification,咸阳,Xianyang,#f97316,6,FALSE
+cn_western_han,asia,cn,中国,China,西汉,Western Han Dynasty,-206,25,600,232,main,cn_han,汉朝前段,A major early phase of the Han dynasty,长安,Chang'an,#ef4444,7,FALSE
+cn_eastern_han,asia,cn,中国,China,东汉,Eastern Han Dynasty,25,220,600,196,main,cn_han,汉朝后段,A later phase of the Han dynasty,洛阳,Luoyang,#ef4444,8,FALSE
+cn_wei,asia,cn,中国,China,三国·魏,Cao Wei,220,265,540,46,parallel,cn_three_kingdoms,三国时期北方政权,Northern regime of the Three Kingdoms period,洛阳,Luoyang,#8b5cf6,9,FALSE
+cn_shu,asia,cn,中国,China,三国·蜀汉,Shu Han,221,263,540,43,parallel,cn_three_kingdoms,三国时期西南政权,Southwestern regime of the Three Kingdoms period,成都,Chengdu,#8b5cf6,10,FALSE
+cn_wu,asia,cn,中国,China,三国·吴,Eastern Wu,222,280,540,59,parallel,cn_three_kingdoms,三国时期江南政权,Southern regime of the Three Kingdoms period,建业,Jianye,#8b5cf6,11,FALSE
+cn_western_jin,asia,cn,中国,China,西晋,Western Jin,265,317,540,53,main,cn_jin,晋朝前期,The early phase of the Jin dynasty,洛阳,Luoyang,#3b82f6,12,FALSE
+cn_eastern_jin,asia,cn,中国,China,东晋,Eastern Jin,317,420,540,104,main,cn_jin,晋朝南迁后的阶段,The southern phase of the Jin dynasty after relocation,建康,Jiankang,#3b82f6,13,FALSE
+cn_sixteen_kingdoms,asia,cn,中国,China,五胡十六国,Sixteen Kingdoms,304,439,540,136,parallel,,北方分裂并行政权时期,An era of fragmented and concurrent northern regimes,多都城,Multiple Capitals,#475569,14,FALSE
+cn_southern_song_dyn,asia,cn,中国,China,南朝·宋,Liu Song,420,479,540,60,parallel,cn_southern_dynasties,南朝首个政权,The first regime of the Southern Dynasties,建康,Jiankang,#06b6d4,15,FALSE
+cn_southern_qi,asia,cn,中国,China,南朝·齐,Southern Qi,479,502,540,24,parallel,cn_southern_dynasties,南朝第二个政权,The second regime of the Southern Dynasties,建康,Jiankang,#06b6d4,16,FALSE
+cn_southern_liang,asia,cn,中国,China,南朝·梁,Liang Dynasty,502,557,540,56,parallel,cn_southern_dynasties,南朝梁政权,Liang regime of the Southern Dynasties,建康,Jiankang,#06b6d4,17,FALSE
+cn_southern_chen,asia,cn,中国,China,南朝·陈,Chen Dynasty,557,589,540,33,parallel,cn_southern_dynasties,南朝最后一个政权,The last regime of the Southern Dynasties,建康,Jiankang,#06b6d4,18,FALSE
+cn_northern_wei,asia,cn,中国,China,北朝·北魏,Northern Wei,386,534,540,149,parallel,cn_northern_dynasties,北朝前期主要政权,The major early regime of the Northern Dynasties,平城 / 洛阳,Pingcheng / Luoyang,#14b8a6,19,FALSE
+cn_eastern_wei,asia,cn,中国,China,北朝·东魏,Eastern Wei,534,550,540,17,parallel,cn_northern_dynasties,北朝分裂后的东部政权,Eastern regime after the split of Northern Wei,邺,Ye,#14b8a6,20,FALSE
+cn_northern_qi,asia,cn,中国,China,北朝·北齐,Northern Qi,550,577,540,28,parallel,cn_northern_dynasties,北朝东部继承政权,Successor eastern regime of the Northern Dynasties,邺,Ye,#14b8a6,21,FALSE
+cn_western_wei,asia,cn,中国,China,北朝·西魏,Western Wei,535,556,540,22,parallel,cn_northern_dynasties,北朝分裂后的西部政权,Western regime after the split of Northern Wei,长安,Chang'an,#14b8a6,22,FALSE
+cn_northern_zhou,asia,cn,中国,China,北朝·北周,Northern Zhou,557,581,540,25,parallel,cn_northern_dynasties,北朝西部继承政权,Successor western regime of the Northern Dynasties,长安,Chang'an,#14b8a6,23,FALSE
+cn_sui,asia,cn,中国,China,隋,Sui Dynasty,581,618,400,38,main,,短暂但关键的再统一王朝,A short but pivotal reunification dynasty,大兴城,Daxing,#eab308,24,FALSE
+cn_tang,asia,cn,中国,China,唐,Tang Dynasty,618,907,1240,290,main,,盛世帝国之一,One of the great imperial golden ages,长安,Chang'an,#ef4444,25,FALSE
+cn_balhae,asia,cn,中国,China,渤海国,Balhae,698,926,50,229,parallel,,东北亚并行政权,A concurrent regime in Northeast Asia,上京龙泉府,Sanggyeong,#0ea5e9,26,FALSE
+cn_five_dyn_ten_king,asia,cn,中国,China,五代十国,Five Dynasties and Ten Kingdoms,902,979,400,78,parallel,,分裂并行政权时期,An era of fragmentation and concurrent regimes,多都城,Multiple Capitals,#a855f7,27,FALSE
+cn_northern_song,asia,cn,中国,China,北宋,Northern Song,960,1127,465,168,main,cn_song,宋朝前期,The early phase of the Song dynasty,开封,Kaifeng,#f43f5e,28,FALSE
+cn_southern_song,asia,cn,中国,China,南宋,Southern Song,1127,1279,465,153,main,cn_song,宋朝南迁后的阶段,The southern phase of the Song dynasty after relocation,临安,Lin'an,#f43f5e,29,FALSE
+cn_liao,asia,cn,中国,China,辽,Liao Dynasty,907,1125,489,219,parallel,,北方契丹政权,Khitan regime in northern China,上京临潢府,Supreme Capital,#38bdf8,30,FALSE
+cn_jin_dyn,asia,cn,中国,China,金,Jin Dynasty,1115,1234,360,120,parallel,,女真建立的北方政权,Jurchen-led northern dynasty,中都,Zhongdu,#facc15,31,FALSE
+cn_western_xia,asia,cn,中国,China,西夏,Western Xia,1038,1227,83,190,parallel,,西北党项政权,Tangut regime in the northwest,兴庆府,Xingqing,#fb923c,32,FALSE
+cn_dali,asia,cn,中国,China,大理,Dali Kingdom,937,1254,72,318,parallel,,西南地区政权,Southwestern regional kingdom,大理,Dali,#2dd4bf,33,FALSE
+cn_qara_khitai,asia,cn,中国,China,西辽,Western Liao / Qara Khitai,1124,1218,,95,parallel,,由辽朝皇族耶律大石西迁后建立的政权，活动中心已转移至中亚，作为中国历史外延政权并列显示。,A polity founded by Yelü Dashi and other Khitan elites after their westward migration from the Liao realm,虎思斡耳朵,Balasagun,#8e6ad8,34,FALSE
+cn_yuan,asia,cn,中国,China,元,Yuan Dynasty,1206,1368,1889,163,main,,蒙古建立的统一王朝,Mongol-led unified dynasty,大都,Dadu,#06b6d4,35,FALSE
+cn_ming,asia,cn,中国,China,明,Ming Dynasty,1368,1644,997,277,main,,汉族重建的统一王朝,Han-led reunified dynasty,南京 / 北京,Nanjing / Beijing,#ef4444,36,FALSE
+cn_qing,asia,cn,中国,China,清,Qing Dynasty,1616,1911,1380,296,main,,中国最后一个帝制王朝,The last imperial dynasty of China,北京,Beijing,#3b82f6,37,FALSE
+cn_republic,asia,cn,中国,China,中華民國,Republic of China,1912,1949,1130,38,main,,中华民国大陆时期,The mainland phase of the Republic of China,南京,Nanjing,#64748b,38,FALSE
+cn_roc_taiwan,asia,cn,中国,China,中華民國（台湾）,Republic of China (Taiwan),1949,,3.6,,main,,1949年后台湾地区政权,The Taiwan-based continuation after 1949,台北,Taipei,#64748b,39,TRUE
+cn_prc,asia,cn,中国,China,中华人民共和国,People's Republic of China,1949,,960,,main,,1949年成立的现行政权,The current state founded in 1949,北京,Beijing,#dc2626,40,TRUE

@@ -1,0 +1,26 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+persia_elam,asia,persia,伊朗（波斯）,Persia / Iran,埃兰文明,Elamite Civilization,-2700,-539,,2162,main,,伊朗高原西南部最早的重要文明之一,One of the earliest major civilizations in southwestern Iran,苏萨,Susa,#22c55e,1,FALSE
+persia_medes,asia,persia,伊朗（波斯）,Persia / Iran,米底王国,Median Empire,-678,-549,,130,main,,波斯崛起前伊朗高原的重要王国,A major Iranian kingdom before the rise of Persia,埃克巴坦那,Ecbatana,#84cc16,2,FALSE
+persia_achaemenid,asia,persia,伊朗（波斯）,Persia / Iran,阿契美尼德帝国,Achaemenid Empire,-550,-330,,221,main,,首个真正意义上的波斯帝国,The first great Persian empire,波斯波利斯 / 苏萨,Persepolis / Susa,#f59e0b,3,FALSE
+persia_alexander,asia,persia,伊朗（波斯）,Persia / Iran,亚历山大征服时期,Alexander's Conquest of Persia,-330,-323,,8,parallel,,波斯帝国被马其顿征服的过渡阶段,The transitional phase after the Macedonian conquest of Persia,巴比伦 / 苏萨,Babylon / Susa,#38bdf8,4,FALSE
+persia_seleucid,asia,persia,伊朗（波斯）,Persia / Iran,塞琉古帝国,Seleucid Empire in Iran,-312,-63,,250,main,,希腊化时代对伊朗高原的统治,Hellenistic rule over much of the Iranian plateau,塞琉西亚 / 安条克,Seleucia / Antioch,#06b6d4,5,FALSE
+persia_parthian,asia,persia,伊朗（波斯）,Persia / Iran,安息帝国,Parthian Empire,-247,224,,472,main,,伊朗重新崛起并与罗马对峙的帝国,A major Iranian empire rivaling Rome,赫卡通皮洛斯 / 泰西封,Hecatompylos / Ctesiphon,#8b5cf6,6,FALSE
+persia_sasanian,asia,persia,伊朗（波斯）,Persia / Iran,萨珊帝国,Sasanian Empire,224,651,,428,main,,古典晚期最重要的波斯帝国之一,One of the most important Persian empires of Late Antiquity,泰西封,Ctesiphon,#ef4444,7,FALSE
+persia_rashidun,asia,persia,伊朗（波斯）,Persia / Iran,正统哈里发征服时期,Rashidun Conquest of Persia,633,661,,29,parallel,,萨珊帝国覆灭与伊斯兰统治建立阶段,The phase of Sasanian collapse and early Islamic conquest,库法 / 巴士拉,Kufa / Basra,#facc15,8,FALSE
+persia_umayyad,asia,persia,伊朗（波斯）,Persia / Iran,倭马亚时期,Umayyad Iran,661,750,,90,parallel,,倭马亚统治下的伊朗地区,Iran under the Umayyad Caliphate,大马士革,Damascus,#eab308,9,FALSE
+persia_abbasid,asia,persia,伊朗（波斯）,Persia / Iran,阿拔斯时期,Abbasid Iran,750,861,,112,parallel,,阿拔斯秩序下伊朗文化重新活跃,The Iranian world under Abbasid rule,巴格达,Baghdad,#ca8a04,10,FALSE
+persia_tahirid,asia,persia,伊朗（波斯）,Persia / Iran,塔希尔王朝,Tahirid Dynasty,821,873,,53,parallel,,阿拔斯时期伊朗本地化王朝之一,One of the early Iranian dynasties under Abbasid suzerainty,尼沙普尔,Nishapur,#14b8a6,11,FALSE
+persia_saffarid,asia,persia,伊朗（波斯）,Persia / Iran,萨法尔王朝,Saffarid Dynasty,861,1003,,143,parallel,,伊朗东部重要地方王朝,A major regional dynasty in eastern Iran,扎兰杰,Zaranj,#f97316,12,FALSE
+persia_samanid,asia,persia,伊朗（波斯）,Persia / Iran,萨曼王朝,Samanid Empire,819,999,,181,main,,波斯文化复兴的重要王朝,A major dynasty of Persian cultural revival,布哈拉,Bukhara,#8b5cf6,13,FALSE
+persia_buyid,asia,persia,伊朗（波斯）,Persia / Iran,白益王朝,Buyid Dynasty,934,1062,,129,main,,伊朗西部与伊拉克的重要什叶派王朝,A major Shia dynasty in western Iran and Iraq,设拉子 / 巴格达,Shiraz / Baghdad,#a855f7,14,FALSE
+persia_seljuk,asia,persia,伊朗（波斯）,Persia / Iran,塞尔柱帝国,Seljuk Empire,1037,1194,,158,main,,突厥化伊朗世界的关键帝国,A key empire in the Turkification of the Iranian world,伊斯法罕,Isfahan,#22c55e,15,FALSE
+persia_khwarazm,asia,persia,伊朗（波斯）,Persia / Iran,花剌子模帝国,Khwarazmian Empire,1077,1231,,155,parallel,,蒙古征服前的重要区域帝国,A major regional empire before the Mongol invasions,乌尔根奇,Urgench,#f59e0b,16,FALSE
+persia_mongol,asia,persia,伊朗（波斯）,Persia / Iran,蒙古征服时期,Mongol Conquest of Persia,1219,1256,,38,parallel,,蒙古扩张重塑伊朗世界的阶段,The phase in which Mongol expansion reshaped Persia,大不里士 / 马拉盖,Tabriz / Maragheh,#64748b,17,FALSE
+persia_ilkhanate,asia,persia,伊朗（波斯）,Persia / Iran,伊儿汗国,Ilkhanate,1256,1357,,102,main,,蒙古帝国在伊朗的分支政权,The Mongol successor state in Iran,大不里士,Tabriz,#3b82f6,18,FALSE
+persia_timurid,asia,persia,伊朗（波斯）,Persia / Iran,帖木儿帝国,Timurid Empire in Iran,1370,1507,,138,main,,帖木儿与其后继者统治伊朗和中亚的阶段,The Timurid phase across Iran and Central Asia,撒马尔罕 / 赫拉特,Samarkand / Herat,#ef4444,19,FALSE
+persia_safavid,asia,persia,伊朗（波斯）,Persia / Iran,萨法维王朝,Safavid Empire,1501,1736,,236,main,,近代伊朗国家认同的重要奠基王朝,A foundational dynasty for early modern Iranian identity,大不里士 / 伊斯法罕,Tabriz / Isfahan,#dc2626,20,FALSE
+persia_afsharid,asia,persia,伊朗（波斯）,Persia / Iran,阿夫沙尔王朝,Afsharid Dynasty,1736,1796,,61,main,,纳迪尔沙建立的军事王朝,A military dynasty founded by Nader Shah,马什哈德,Mashhad,#f97316,21,FALSE
+persia_zand,asia,persia,伊朗（波斯）,Persia / Iran,赞德王朝,Zand Dynasty,1751,1794,,44,parallel,,萨法维后伊朗南部重要政权,A major post-Safavid polity in southern Iran,设拉子,Shiraz,#14b8a6,22,FALSE
+persia_qajar,asia,persia,伊朗（波斯）,Persia / Iran,卡扎尔王朝,Qajar Dynasty,1789,1925,,137,main,,近代伊朗的王朝国家,The dynastic state of modern Iran,德黑兰,Tehran,#8b5cf6,23,FALSE
+persia_pahlavi,asia,persia,伊朗（波斯）,Persia / Iran,巴列维王朝,Pahlavi Dynasty,1925,1979,,55,main,,现代化与民族国家重建阶段,A phase of modernization and national state-building,德黑兰,Tehran,#06b6d4,24,FALSE
+persia_islamic_republic,asia,persia,伊朗（波斯）,Persia / Iran,伊朗伊斯兰共和国,Islamic Republic of Iran,1979,,165,,main,,1979年革命后的现代伊朗国家,The modern Iranian state after the 1979 revolution,德黑兰,Tehran,#16a34a,25,TRUE

@@ -1,0 +1,8 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+nz_maori,oceania,nz,新西兰,New Zealand,毛利人定居与部族社会,Maori Settlement and Tribal Society,1000,1840,,841,main,,欧洲殖民前毛利社会形成与演化阶段,The formation and development of Maori society before formal British colonization,多中心,Multiple Centers,#22c55e,1,FALSE
+nz_treaty_waitangi,oceania,nz,新西兰,New Zealand,怀唐伊条约与殖民开端,Treaty of Waitangi and Early Colonial Rule,1840,1852,,13,main,,英国主权宣示与殖民统治初期,The early colonial phase following British sovereignty and the Treaty of Waitangi,奥克兰,Auckland,#38bdf8,2,FALSE
+nz_colonial_government,oceania,nz,新西兰,New Zealand,殖民地政府时期,Colony of New Zealand,1853,1907,,55,main,,负责政府形成与殖民地制度发展阶段,The phase of responsible government and colonial institutional development,奥克兰 / 惠灵顿,Auckland / Wellington,#06b6d4,3,FALSE
+nz_land_wars,oceania,nz,新西兰,New Zealand,新西兰战争,New Zealand Wars,1845,1872,,28,parallel,,殖民政府与毛利部族之间的冲突阶段,The period of conflict between colonial authorities and Maori groups,奥克兰 / 多战区,Auckland / Multiple Theatres,#dc2626,4,FALSE
+nz_dominion,oceania,nz,新西兰,New Zealand,新西兰自治领,Dominion of New Zealand,1907,1947,,41,main,,自治领时期与国家认同逐步形成阶段,The dominion era and the gradual formation of national identity,惠灵顿,Wellington,#8b5cf6,5,FALSE
+nz_postwar,oceania,nz,新西兰,New Zealand,战后新西兰,Postwar New Zealand,1947,1986,,40,main,,独立成熟与战后福利国家建设阶段,The era of full independence and postwar welfare-state development,惠灵顿,Wellington,#2563eb,6,FALSE
+nz_modern,oceania,nz,新西兰,New Zealand,现代新西兰,Contemporary New Zealand,1986,,,,main,,1986年宪制改革以来的现代国家阶段,The modern state since the constitutional reforms of 1986,惠灵顿,Wellington,#16a34a,7,TRUE

@@ -1,0 +1,15 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+jp_ancient,asia,jp,日本,Japan,古代,Ancient Japan,57,146,30,90,main,,早期日本政权形成阶段,Early formative phase of Japanese polity,,,#06b6d4,1,FALSE
+jp_yamato,asia,jp,日本,Japan,大和时代,Yamato Period,146,710,30,565,main,,大和政权逐步整合日本列岛,The Yamato polity gradually consolidated the Japanese archipelago,飞鸟 / 藤原京,Asuka / Fujiwara-kyo,#06b6d4,2,FALSE
+jp_nara,asia,jp,日本,Japan,奈良时代,Nara Period,710,801,30,92,main,,律令国家逐步成形,The ritsuryo state took shape,奈良,Nara,#06b6d4,3,FALSE
+jp_heian,asia,jp,日本,Japan,平安时代,Heian Period,801,1191,30,391,main,,贵族文化高度发展,An era of aristocratic court culture,平安京,Heian-kyo,#06b6d4,4,FALSE
+jp_kamakura,asia,jp,日本,Japan,镰仓时代,Kamakura Period,1192,1333,30,142,main,,武家政权确立,The military government was established,镰仓,Kamakura,#06b6d4,5,FALSE
+jp_kenmu,asia,jp,日本,Japan,建武新政,Kenmu Restoration,1334,1339,30,6,parallel,,短暂的皇权复兴尝试,A short-lived attempt to restore imperial rule,京都,Kyoto,#06b6d4,6,FALSE
+jp_nanboku_muromachi_sengoku,asia,jp,日本,Japan,南北朝时代・室町时代・战国时代,"Nanboku-cho, Muromachi and Sengoku Periods",1336,1575,30,240,main,,从南北朝分裂到战国混战,From dynastic division to the Warring States era,京都,Kyoto,#06b6d4,7,FALSE
+jp_azuchi_momoyama,asia,jp,日本,Japan,安土桃山时代,Azuchi-Momoyama Period,1576,1603,30,28,main,,统一进程加速,The unification process accelerated,安土 / 大坂,Azuchi / Osaka,#06b6d4,8,FALSE
+jp_edo,asia,jp,日本,Japan,江户时代,Edo Period,1603,1868,35,266,main,,德川幕府长期统治时期,The era of Tokugawa shogunal rule,江户,Edo,#06b6d4,9,FALSE
+jp_meiji,asia,jp,日本,Japan,明治时代,Meiji Era,1868,1912,35,45,main,,近代化与国家重建阶段,An era of modernization and state transformation,东京,Tokyo,#06b6d4,10,FALSE
+jp_taisho,asia,jp,日本,Japan,大正时代,Taisho Era,1913,1926,35,14,main,,短暂但重要的过渡时期,A short but important transitional era,东京,Tokyo,#06b6d4,11,FALSE
+jp_showa,asia,jp,日本,Japan,昭和时代,Showa Era,1926,1989,38,64,main,,涵盖战争与战后重建,An era spanning war and postwar reconstruction,东京,Tokyo,#06b6d4,12,FALSE
+jp_heisei,asia,jp,日本,Japan,平成时代,Heisei Era,1989,2019,38,31,main,,冷战后日本发展的阶段,Japan in the post-Cold War era,东京,Tokyo,#06b6d4,13,FALSE
+jp_reiwa,asia,jp,日本,Japan,令和时代,Reiwa Era,2019,,38,,main,,当前日本年号,Current era of Japan,东京,Tokyo,#06b6d4,14,TRUE

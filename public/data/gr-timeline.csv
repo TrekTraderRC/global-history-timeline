@@ -1,0 +1,14 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+gr_bronze_age,europe,gr,希腊,Greece,青铜时代希腊,Bronze Age Greece,-3000,-1100,,1901,main,,爱琴文明与迈锡尼世界,The Aegean and Mycenaean worlds,克诺索斯 / 迈锡尼,Knossos / Mycenae,#22c55e,1,FALSE
+gr_dark_age,europe,gr,希腊,Greece,希腊黑暗时代,Greek Dark Age,-1100,-800,,301,main,,迈锡尼文明崩溃后至城邦重新兴起前的过渡时期,The transitional period between the collapse of the Mycenaean world and the rise of the polis,多中心,Multiple Centers,#64748b,2,FALSE
+gr_archaic_classical,europe,gr,希腊,Greece,古风与古典希腊,Archaic and Classical Greece,-800,-323,,478,main,,城邦政治与古典文明高峰,The age of polis politics and classical civilization,雅典 / 斯巴达,Athens / Sparta,#38bdf8,2,FALSE
+gr_macedonian_hellenistic,europe,gr,希腊,Greece,马其顿与希腊化时代,Macedonian and Hellenistic Greece,-359,-146,,214,main,,马其顿崛起与希腊化扩张,The rise of Macedon and the Hellenistic age,佩拉 / 雅典,Pella / Athens,#f59e0b,3,FALSE
+gr_roman_greece,europe,gr,希腊,Greece,罗马希腊,Roman Greece,-146,330,,477,main,,希腊纳入罗马帝国后的一体化阶段,Greece within the Roman imperial order,雅典 / 科林斯,Athens / Corinth,#64748b,4,FALSE
+gr_byzantine,europe,gr,希腊,Greece,拜占庭时期,Byzantine Greece,330,1453,,1124,main,,东罗马 / 拜占庭文明中的希腊世界,The Greek world within the Eastern Roman / Byzantine sphere,君士坦丁堡,Constantinople,#8b5cf6,5,FALSE
+gr_latin_states,europe,gr,希腊,Greece,拉丁占领与诸侯国,Latin States in Greece,1204,1460,,257,parallel,,第四次十字军后希腊地区拉丁诸国,The Latin states in Greece after the Fourth Crusade,雅典 / 纳夫普利翁等,Athens / Nafplio etc.,#a855f7,6,FALSE
+gr_ottoman,europe,gr,希腊,Greece,奥斯曼希腊,Ottoman Greece,1453,1830,,378,main,,奥斯曼统治下的希腊地区,Greek lands under Ottoman rule,君士坦丁堡 / 地方中心,Istanbul / Regional Centers,#94a3b8,7,FALSE
+gr_independence_war,europe,gr,希腊,Greece,希腊独立战争,Greek War of Independence,1821,1830,,10,parallel,,现代希腊独立建国的战争,The war that led to modern Greek independence,纳夫普利翁,Nafplio,#dc2626,8,FALSE
+gr_kingdom,europe,gr,希腊,Greece,希腊王国,Kingdom of Greece,1832,1924,,93,main,,近代希腊王国阶段,The modern Kingdom of Greece,雅典,Athens,#2563eb,9,FALSE
+gr_second_republic,europe,gr,希腊,Greece,希腊第二共和国,Second Hellenic Republic,1924,1935,,12,main,,短暂的共和政体,A brief republican period,雅典,Athens,#ef4444,10,FALSE
+gr_restored_monarchy,europe,gr,希腊,Greece,王政恢复与战后时期,Restored Monarchy and Postwar Greece,1935,1973,,39,main,,包括二战、内战与战后重建,"The period including WWII, civil war, and reconstruction",雅典,Athens,#2563eb,11,FALSE
+gr_third_republic,europe,gr,希腊,Greece,希腊第三共和国,Third Hellenic Republic,1974,,,,main,,现行希腊共和国,The current Hellenic republic,雅典,Athens,#16a34a,12,TRUE

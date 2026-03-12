@@ -1,0 +1,18 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+es_iberian,Europe,es,西班牙,Spain,伊比利亚部族时期,Iberian Tribal Period,-1000,-218,,783,main,,罗马征服前的伊比利亚半岛部族阶段,The tribal phase of Iberia before Roman conquest,多中心,Multiple Centers,#22c55e,1,FALSE
+es_roman_hispania,Europe,es,西班牙,Spain,罗马西班牙,Roman Hispania,-218,409,,628,main,,伊比利亚半岛并入罗马世界的时期,The period when Iberia was integrated into the Roman world,塔拉科 / 梅里达,Tarraco / Merida,#38bdf8,2,FALSE
+es_visigothic,Europe,es,西班牙,Spain,西哥特王国,Visigothic Kingdom,418,711,,294,main,,西罗马后伊比利亚的日耳曼王国,The Germanic kingdom in Iberia after Rome,托莱多,Toledo,#8b5cf6,3,FALSE
+es_al_andalus,Europe,es,西班牙,Spain,安达卢斯,Al-Andalus,711,1492,,782,parallel,,穆斯林统治下的伊比利亚地区,Muslim-ruled Iberia,科尔多瓦 / 格拉纳达,Cordoba / Granada,#16a34a,4,FALSE
+es_christian_kingdoms,Europe,es,西班牙,Spain,基督教诸国时期,Christian Kingdoms of Iberia,722,1479,,758,parallel,,卡斯蒂利亚、阿拉贡、莱昂等并立时期,The era of competing Christian kingdoms such as Castile and Aragon,多中心,Multiple Centers,#f59e0b,5,FALSE
+es_crown_of_castile,Europe,es,西班牙,Spain,卡斯蒂利亚王国,Crown of Castile,1230,1516,,287,parallel,,统一西班牙前最重要的基督教王国之一,One of the most important Christian kingdoms before Spanish unification,布尔戈斯 / 巴利亚多利德,Burgos / Valladolid,#f97316,6,FALSE
+es_crown_of_aragon,Europe,es,西班牙,Spain,阿拉贡王国,Crown of Aragon,1162,1716,,555,parallel,,地中海导向的伊比利亚王权,A Mediterranean-oriented Iberian monarchy,萨拉戈萨 / 巴塞罗那,Zaragoza / Barcelona,#f97316,7,FALSE
+es_spanish_monarchy,Europe,es,西班牙,Spain,统一西班牙王权,Spanish Monarchy,1479,1700,,222,main,,卡斯蒂利亚与阿拉贡联合后的王权结构,The monarchy formed by the dynastic union of Castile and Aragon,托莱多 / 马德里,Toledo / Madrid,#dc2626,8,FALSE
+es_habsburg_spain,Europe,es,西班牙,Spain,哈布斯堡西班牙,Habsburg Spain,1516,1700,,185,main,,西班牙帝国的黄金时代,The golden age of the Spanish Empire,马德里,Madrid,#ef4444,9,FALSE
+es_bourbon_spain,Europe,es,西班牙,Spain,波旁西班牙,Bourbon Spain,1700,1808,,109,main,,波旁王朝下的西班牙改革时期,Spain under Bourbon reform monarchy,Madrid,Madrid,#dc2626,10,FALSE
+es_napoleonic,Europe,es,西班牙,Spain,拿破仑战争与独立战争,Napoleonic Spain and Peninsular War,1808,1814,,7,parallel,,法国入侵与西班牙独立战争时期,The era of French invasion and the Peninsular War,Madrid / 加的斯,Madrid / Cadiz,#64748b,11,FALSE
+es_constitutional_monarchy,Europe,es,西班牙,Spain,立宪君主制阶段,Constitutional Monarchy in Spain,1814,1873,,60,main,,19世纪西班牙君主制与自由主义转型阶段,The 19th-century transition of monarchy and liberalism in Spain,Madrid,Madrid,#8b5cf6,12,FALSE
+es_first_republic,Europe,es,西班牙,Spain,西班牙第一共和国,First Spanish Republic,1873,1874,,2,main,,短暂的共和实验,A brief republican experiment,Madrid,Madrid,#ef4444,13,FALSE
+es_restoration,Europe,es,西班牙,Spain,波旁复辟时期,Restoration Spain,1874,1931,,58,main,,波旁复辟后的立宪王国,The restored Bourbon constitutional monarchy,Madrid,Madrid,#8b5cf6,14,FALSE
+es_second_republic,Europe,es,西班牙,Spain,西班牙第二共和国,Second Spanish Republic,1931,1939,,9,main,,现代西班牙的重要共和国阶段,A major modern republican phase in Spain,Madrid,Madrid,#ef4444,15,FALSE
+es_franco,Europe,es,西班牙,Spain,佛朗哥西班牙,Francoist Spain,1939,1975,,37,main,,内战后长期威权统治时期,The long authoritarian period after the Civil War,Madrid,Madrid,#111827,16,FALSE
+es_constitutional_state,Europe,es,西班牙,Spain,现代西班牙,Contemporary Spain,1978,,50,,main,,1978年宪法确立后的现代西班牙,The modern Spanish state under the 1978 Constitution,Madrid,Madrid,#16a34a,17,TRUE

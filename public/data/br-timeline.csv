@@ -1,0 +1,10 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+br_precolonial,americas,br,巴西,Brazil,前殖民原住民世界,Pre-Colonial Indigenous Brazil,-1000,1500,,2501,main,,葡萄牙到来前巴西地区多样的原住民社会,Diverse Indigenous societies in Brazil before Portuguese arrival,多中心,Multiple Centers,#22c55e,1,FALSE
+br_portuguese_colony,americas,br,巴西,Brazil,葡属巴西,Colonial Brazil,1500,1815,,316,main,,葡萄牙殖民统治时期,The period of Portuguese colonial rule,萨尔瓦多 / 里约热内卢,Salvador / Rio de Janeiro,#38bdf8,2,FALSE
+br_united_kingdom,americas,br,巴西,Brazil,葡萄牙—巴西—阿尔加维联合王国,"United Kingdom of Portugal, Brazil and the Algarves",1815,1822,,8,main,,巴西地位提升为联合王国组成部分,The period when Brazil became part of a transatlantic united kingdom,里约热内卢,Rio de Janeiro,#8b5cf6,3,FALSE
+br_empire,americas,br,巴西,Brazil,巴西帝国,Empire of Brazil,1822,1889,,68,main,,独立后的巴西帝国,The Brazilian Empire after independence,里约热内卢,Rio de Janeiro,#f59e0b,4,FALSE
+br_old_republic,americas,br,巴西,Brazil,旧共和国,Old Republic of Brazil,1889,1930,,42,main,,帝国终结后的寡头共和国,The oligarchic republic after the fall of the empire,里约热内卢,Rio de Janeiro,#ef4444,5,FALSE
+br_vargas,americas,br,巴西,Brazil,瓦加斯时代,Vargas Era,1930,1945,,16,main,,国家集权与工业化加速阶段,The era of centralized state-building and industrialization,里约热内卢,Rio de Janeiro,#dc2626,6,FALSE
+br_second_republic,americas,br,巴西,Brazil,第二共和国,Second Brazilian Republic,1946,1964,,19,main,,战后民主时期,The postwar democratic phase,里约热内卢 / 巴西利亚,Rio de Janeiro / Brasilia,#2563eb,7,FALSE
+br_military,americas,br,巴西,Brazil,军政府时期,Military Regime in Brazil,1964,1985,,22,main,,军方统治时期,The period of military rule,巴西利亚,Brasilia,#111827,8,FALSE
+br_new_republic,americas,br,巴西,Brazil,新共和国,New Republic of Brazil,1985,,,,main,,现代巴西民主共和国,The modern democratic republic of Brazil,巴西利亚,Brasilia,#16a34a,9,TRUE

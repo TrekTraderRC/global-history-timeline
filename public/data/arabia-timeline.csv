@@ -1,0 +1,29 @@
+﻿id,group_key,country_key,country_name_zh,country_name_en,period_name_zh,period_name_en,start_year,end_year,area_10k_km2,duration_years,type,parent_id,notes_zh,notes_en,capital_zh,capital_en,color,sort_order,is_ongoing
+arabia_ancient_south,asia,arabia,阿拉伯半岛,Arabian Peninsula,南阿拉伯古国时期,Ancient South Arabian Kingdoms,-1200,525,,1726,main,,也门及南阿拉伯地区古代王国群的总称,"A collective phase of ancient kingdoms in South Arabia, especially Yemen",马里卜 / 扎法尔,Marib / Zafar,#22c55e,1,FALSE
+arabia_saba,asia,arabia,阿拉伯半岛,Arabian Peninsula,示巴王国,Sabaean Kingdom,-800,275,,1076,parallel,arabia_ancient_south,南阿拉伯最著名的古代王国之一,One of the most famous ancient kingdoms in South Arabia,马里卜,Marib,#84cc16,2,FALSE
+arabia_minaean,asia,arabia,阿拉伯半岛,Arabian Peninsula,米奈王国,Minaean Kingdom,-800,100,,901,parallel,arabia_ancient_south,依靠乳香贸易兴起的古代王国,An ancient kingdom linked to incense trade,卡尔纳乌,Qarnawu,#a3e635,3,FALSE
+arabia_qataban,asia,arabia,阿拉伯半岛,Arabian Peninsula,盖特班王国,Qataban Kingdom,-400,200,,601,parallel,arabia_ancient_south,南阿拉伯古代区域性王国,A regional kingdom in ancient South Arabia,提姆纳,Timna,#65a30d,4,FALSE
+arabia_hadramawt,asia,arabia,阿拉伯半岛,Arabian Peninsula,哈德拉毛王国,Hadramawt Kingdom,-800,300,,1101,parallel,arabia_ancient_south,控制南阿拉伯东部与海上贸易,A kingdom in eastern South Arabia involved in maritime trade,沙卜瓦,Shabwa,#16a34a,5,FALSE
+arabia_himyar,asia,arabia,阿拉伯半岛,Arabian Peninsula,希木叶尔王国,Himyarite Kingdom,110,525,,416,main,,统一南阿拉伯的重要王国,A major kingdom that unified much of South Arabia,扎法尔,Zafar,#0ea5e9,6,FALSE
+arabia_nabataean,asia,arabia,阿拉伯半岛,Arabian Peninsula,纳巴泰王国,Nabataean Kingdom,-300,106,,407,parallel,,阿拉伯北部与约旦地区的商贸王国,A commercial kingdom in northern Arabia and the Levant,佩特拉,Petra,#38bdf8,7,FALSE
+arabia_kindah,asia,arabia,阿拉伯半岛,Arabian Peninsula,肯达王国,Kingdom of Kindah,450,600,,151,parallel,,伊斯兰前阿拉伯中部的重要部族王权,A major tribal kingdom in central Arabia before Islam,盖尔耶特扎特卡赫勒姆 / 法乌,Qaryat Dhat Kahl / al-Faw,#06b6d4,8,FALSE
+arabia_early_islam,asia,arabia,阿拉伯半岛,Arabian Peninsula,伊斯兰兴起与阿拉伯统一,Early Islamic Arabia,610,632,,23,main,,伊斯兰在阿拉伯半岛兴起并完成统一的阶段,The rise of Islam and the unification of Arabia,麦加 / 麦地那,Mecca / Medina,#f59e0b,9,FALSE
+arabia_rashidun,asia,arabia,阿拉伯半岛,Arabian Peninsula,正统哈里发时期,Rashidun Caliphate,632,661,,30,main,,伊斯兰共同体最初的扩张阶段,The first expansion phase of the Islamic community,麦地那 / 库法,Medina / Kufa,#facc15,10,FALSE
+arabia_umayyad,asia,arabia,阿拉伯半岛,Arabian Peninsula,倭马亚哈里发国,Umayyad Caliphate,661,750,,90,main,,以阿拉伯为核心向外扩张的大帝国,The great Arab-centered empire of early Islamic expansion,大马士革,Damascus,#eab308,11,FALSE
+arabia_abbasid,asia,arabia,阿拉伯半岛,Arabian Peninsula,阿拔斯哈里发国,Abbasid Caliphate,750,1258,,509,main,,阿拉伯半岛融入更广阔伊斯兰世界秩序的阶段,A phase in which Arabia was integrated into the wider Islamic world order,巴格达,Baghdad,#ca8a04,12,FALSE
+arabia_qarmatian,asia,arabia,阿拉伯半岛,Arabian Peninsula,卡尔马特时期,Qarmatian Period in Eastern Arabia,899,1077,,179,parallel,,东阿拉伯的重要异端政权,A major heterodox polity in eastern Arabia,哈杰尔,Hajar,#a855f7,13,FALSE
+arabia_sharifate,asia,arabia,阿拉伯半岛,Arabian Peninsula,麦加谢里夫国,Sharifate of Mecca,968,1925,,958,parallel,,控制圣城地区的长期地方政权,A long-lived polity controlling the holy cities region,麦加,Mecca,#8b5cf6,14,FALSE
+arabia_rasulid,asia,arabia,阿拉伯半岛,Arabian Peninsula,拉苏尔王朝,Rasulid Dynasty,1229,1454,,226,parallel,,也门中世纪重要王朝,A major medieval dynasty in Yemen,塔伊兹,Taiz,#f97316,15,FALSE
+arabia_oman_imamate,asia,arabia,阿拉伯半岛,Arabian Peninsula,阿曼伊玛目国,Omani Imamate,751,1957,,1207,parallel,,阿曼内陆伊巴德派政权,Ibadi inland polity in Oman,尼兹瓦,Nizwa,#14b8a6,16,FALSE
+arabia_mamluk_hejaz,asia,arabia,阿拉伯半岛,Arabian Peninsula,马穆鲁克对汉志的影响,Mamluk Influence in Hejaz,1269,1517,,249,parallel,,埃及马穆鲁克对圣城地区的保护与控制,Mamluk influence over the holy cities region,麦加 / 麦地那,Mecca / Medina,#64748b,17,FALSE
+arabia_ottoman_hejaz,asia,arabia,阿拉伯半岛,Arabian Peninsula,奥斯曼统治汉志,Ottoman Hejaz,1517,1916,,400,parallel,,奥斯曼帝国对汉志地区的统治与宗主权,Ottoman rule and suzerainty over the Hejaz,麦加 / 麦地那,Mecca / Medina,#94a3b8,18,FALSE
+arabia_ottoman_yemen,asia,arabia,阿拉伯半岛,Arabian Peninsula,奥斯曼统治也门,Ottoman Yemen,1538,1918,,381,parallel,,奥斯曼帝国在也门的多次统治阶段,Ottoman rule in Yemen across several phases,萨那 / 摩卡,Sanaa / Mocha,#94a3b8,19,FALSE
+arabia_first_saudi,asia,arabia,阿拉伯半岛,Arabian Peninsula,第一沙特国,First Saudi State,1727,1818,,92,main,,阿拉伯中部瓦哈比—沙特政权起点,The first Saudi-Wahhabi state in central Arabia,德拉伊耶,Diriyah,#22c55e,20,FALSE
+arabia_second_saudi,asia,arabia,阿拉伯半岛,Arabian Peninsula,第二沙特国,Second Saudi State,1824,1891,,68,main,,利雅得为中心的第二次沙特统治,The second Saudi polity centered on Riyadh,利雅得,Riyadh,#16a34a,21,FALSE
+arabia_jabal_shammar,asia,arabia,阿拉伯半岛,Arabian Peninsula,沙马尔山酋长国,Emirate of Jabal Shammar,1836,1921,,86,parallel,,阿拉伯中北部与沙特并立的重要政权,A major rival polity to the Saudis in north-central Arabia,哈伊勒,Ha'il,#65a30d,22,FALSE
+arabia_third_saudi,asia,arabia,阿拉伯半岛,Arabian Peninsula,第三沙特国,Third Saudi State,1902,1932,,31,main,,现代沙特阿拉伯建立前夕的统一进程,The unification phase preceding modern Saudi Arabia,利雅得,Riyadh,#0f766e,23,FALSE
+arabia_arab_revolt,asia,arabia,阿拉伯半岛,Arabian Peninsula,阿拉伯大起义,Arab Revolt in Hejaz,1916,1918,,3,parallel,,第一次世界大战期间反奥斯曼起义,The anti-Ottoman revolt during World War I,麦加,Mecca,#dc2626,24,FALSE
+arabia_yemen_mutawakkilite,asia,arabia,阿拉伯半岛,Arabian Peninsula,也门穆塔瓦基利亚王国,Mutawakkilite Kingdom of Yemen,1918,1962,,45,parallel,,现代也门王国时期,The royal phase of modern Yemen,萨那,Sanaa,#dc2626,25,FALSE
+arabia_saudi,asia,arabia,阿拉伯半岛,Arabian Peninsula,沙特阿拉伯,Kingdom of Saudi Arabia,1932,,215,,main,,现代阿拉伯半岛最大国家,The largest modern state on the Arabian Peninsula,利雅得,Riyadh,#16a34a,26,TRUE
+arabia_gulf_states,asia,arabia,阿拉伯半岛,Arabian Peninsula,海湾国家体系,Gulf States System,1971,,30,,main,,现代海湾君主国家体系,The modern Gulf monarchies system,多首都,Multiple Capitals,#38bdf8,27,TRUE
+arabia_yemen_republic,asia,arabia,阿拉伯半岛,Arabian Peninsula,也门共和国,Republic of Yemen,1990,,53,,main,,南北也门统一后的国家,The unified Yemeni republic after 1990,萨那,Sanaa,#ef4444,28,TRUE
