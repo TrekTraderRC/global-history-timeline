@@ -441,7 +441,7 @@ export default function App() {
   const [manifest, setManifest] = useState({ groups: [], countries: [], cardGroups: [], ui: { showCardGroups: true } });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [lang, setLang] = useState("zh");
+  const [lang, setLang] = useState("en");
   const [donateOpen, setDonateOpen] = useState(false);
   const [search, setSearch] = useState("");
   const [groupFilter, setGroupFilter] = useState("all");
@@ -585,26 +585,26 @@ export default function App() {
       noteEn: "Support via PayPal QR or linked payment flow.",
     },
     {
-      key: "alipay",
-      label: "Alipay",
-      image: "/donate/alipay.png",
-      noteZh: "请使用支付宝扫码支持。",
-      noteEn: "Scan with Alipay to support the project.",
-    },
-    {
       key: "wechatpay",
       label: "WeChat Pay",
       image: "/donate/wechatpay.png",
       noteZh: "请使用微信扫码支持。",
       noteEn: "Scan with WeChat Pay to support the project.",
     },
-    {
-      key: "more",
-      label: lang === "zh" ? "更多方式（预留）" : "More Options (Placeholder)",
-      image: "",
-      noteZh: "这里预留给未来新增的赞助方式，例如 Stripe、银行卡或其他渠道。",
-      noteEn: "Reserved for future support methods such as Stripe, card payment, or other channels.",
-    },
+    // {
+    //   key: "alipay",
+    //   label: "Alipay",
+    //   image: "/donate/alipay.png",
+    //   noteZh: "请使用支付宝扫码支持。",
+    //   noteEn: "Scan with Alipay to support the project.",
+    // },    
+    // {
+    //   key: "more",
+    //   label: lang === "zh" ? "更多方式（预留）" : "More Options (Placeholder)",
+    //   image: "",
+    //   noteZh: "这里预留给未来新增的赞助方式，例如 Stripe、银行卡或其他渠道。",
+    //   noteEn: "Reserved for future support methods such as Stripe, card payment, or other channels.",
+    // },
   ];
 
   const [hoveredBar, setHoveredBar] = useState(null);
@@ -923,8 +923,8 @@ export default function App() {
 
               <div style={styles.donateIntro}>
                 {lang === "zh"
-                  ? "你可以选择下面任一方式支持这个项目。二维码图片放入 public/donate/ 目录后会自动显示。"
-                  : "You can support this project using any of the methods below. QR images will display automatically once placed in the public/donate/ directory."}
+                  ? "你可以选择下面任一方式支持这个项目。"
+                  : "You can support this project using any of the methods below."}
               </div>
 
               <div style={styles.donateMethodList}>

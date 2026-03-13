@@ -5,7 +5,7 @@
     "title_en": "Global History Parallel Timeline Ribbons",
     "subtitle_zh": "全球视野 · 并行比较 · 交互探索",
     "subtitle_en": "Global View · Parallel Comparison · Interactive Exploration",
-    "default_language": "zh",
+    "default_language": "en",
     "data_version": "v1.0.0",
     "year_range": {
       "min_year": -4000,
